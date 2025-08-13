@@ -1,6 +1,6 @@
-# E-commerce Next.js (App Router) — Example Project
+# E-commerce Next.js (App Router) — MyStore
 
-This is a ready-to-run example e-commerce site built with Next.js (App Router), Tailwind CSS, Stripe integration, and a simple Zustand cart store.
+This is a ready-to-run e-commerce site built with Next.js (App Router), Tailwind CSS, Stripe integration, and a simple Zustand cart store.
 
 ## Features
 - Products & Prices loaded from Stripe (server-side API routes).
@@ -34,4 +34,3 @@ npm run dev
 - This project uses server-only Stripe secret key inside `app/api/*` routes.
 - Optionally add a webhook endpoint to validate payment completions.
 
-Enjoy! — If you want adjustments (webhooks, server-side product fetching, or demo Stripe data), tell me which one and I’ll update the zip.
